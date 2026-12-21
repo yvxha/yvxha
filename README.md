@@ -8,4 +8,4 @@
 ![](https://streak-stats.demolab.com/?user=yvxha&theme=date_night&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=yvxha&theme=date_night&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-[![](https://komarev.com/ghpvc/?username=yvxha&icon=0&color=4)](https://visitcount.itsvg.in)
+![Profile views](https://komarev.com/ghpvc/?username=yvxha&color=d98ca8&style=flat)
