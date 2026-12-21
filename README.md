@@ -1,11 +1,62 @@
-## Hello, I'm Yasha 🎀
+<h1 align="center">Hi, I'm Yasha 🎀</h1>
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white)
+<p align="center">
+  Computer Science Student · Web Development · UI/UX Design
+</p>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=yvxha&theme=date_night&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=yvxha&theme=date_night&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=yvxha&theme=date_night&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+  <i>Romanticizing my life as a developer ౨ৎ</i>
+</p>
+
+## About Me
+
+✧ I love coding and making things both pretty and functional
+✧ Currently exploring full-stack development and AI
+✧ A bit of a perfectionist, especially when it comes to UI design
+✧ When I'm not coding, I'm probably painting or gaming
+
+## ♡ Tech Stack
+
+### Programming Languages
+![JavaScript](https://img.shields.io/badge/JavaScript-F4C2D7?style=for-the-badge&logo=javascript&logoColor=392533)
+![Java](https://img.shields.io/badge/Java-F4C2D7?style=for-the-badge&logo=openjdk&logoColor=392533)
+![Python](https://img.shields.io/badge/Python-F4C2D7?style=for-the-badge&logo=python&logoColor=392533)
+![C++](https://img.shields.io/badge/C%2B%2B-F4C2D7?style=for-the-badge&logo=cplusplus&logoColor=392533)
+
+### Web Development
+![HTML5](https://img.shields.io/badge/HTML5-F4C2D7?style=for-the-badge&logo=html5&logoColor=392533)
+![CSS3](https://img.shields.io/badge/CSS3-F4C2D7?style=for-the-badge&logo=css&logoColor=392533)
+![React](https://img.shields.io/badge/React-F4C2D7?style=for-the-badge&logo=react&logoColor=392533)
+![FastAPI](https://img.shields.io/badge/FastAPI-F4C2D7?style=for-the-badge&logo=fastapi&logoColor=392533)
+
+### Databases
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-F4C2D7?style=for-the-badge&logo=postgresql&logoColor=392533)
+![MySQL](https://img.shields.io/badge/MySQL-F4C2D7?style=for-the-badge&logo=mysql&logoColor=392533)
+![SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-F4C2D7?style=for-the-badge)
+
+### Deployment
+![Vercel](https://img.shields.io/badge/Vercel-F4C2D7?style=for-the-badge&logo=vercel&logoColor=392533)
+
+### Design & Creative Tools
+![Figma](https://img.shields.io/badge/Figma-F4C2D7?style=for-the-badge&logo=figma&logoColor=392533)
+![Canva](https://img.shields.io/badge/Canva-F4C2D7?style=for-the-badge&logo=canva&logoColor=392533)
+![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-F4C2D7?style=for-the-badge)
+![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-F4C2D7?style=for-the-badge)
+![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-F4C2D7?style=for-the-badge)
+
+## ♡ GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=yvxha&theme=date_night&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Stats" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=yvxha&theme=date_night&hide_border=true" alt="GitHub Streak" />
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=yvxha&theme=date_night&hide_border=true&layout=compact" alt="Most Used Languages" />
+</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=yvxha&color=d98ca8&style=flat" alt="Profile Views" />
+</p>
 
 ![Profile views](https://komarev.com/ghpvc/?username=yvxha&color=d98ca8&style=flat)
