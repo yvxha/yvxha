@@ -42,7 +42,7 @@
 ![Canva](https://img.shields.io/badge/Canva-D8B4B0?style=for-the-badge&logo=canva&logoColor=392533)
 ![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-D8B4B0?style=for-the-badge)
 ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-D8B4B0?style=for-the-badge)
-![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-F4C2D7?style=for-the-badge)
+![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-D8B4B0?style=for-the-badge)
 
 ## ♡ GitHub Stats
 
