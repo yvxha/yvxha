@@ -18,31 +18,31 @@
 ## ♡ Tech Stack
 
 ### Programming Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-D8B4B0?style=for-the-badge&logo=javascript&logoColor=392533)
-![Java](https://img.shields.io/badge/Java-D8B4B0?style=for-the-badge&logo=openjdk&logoColor=392533)
-![Python](https://img.shields.io/badge/Python-D8B4B0?style=for-the-badge&logo=python&logoColor=392533)
-![C++](https://img.shields.io/badge/C%2B%2B-D8B4B0?style=for-the-badge&logo=cplusplus&logoColor=392533)
+![JavaScript](https://img.shields.io/badge/JavaScript-E6BDBC?style=for-the-badge&logo=javascript&logoColor=392533)
+![Java](https://img.shields.io/badge/Java-E6BDBC?style=for-the-badge&logo=openjdk&logoColor=392533)
+![Python](https://img.shields.io/badge/Python-E6BDBC?style=for-the-badge&logo=python&logoColor=392533)
+![C++](https://img.shields.io/badge/C%2B%2B-E6BDBC?style=for-the-badge&logo=cplusplus&logoColor=392533)
 
 ### Web Development
-![HTML5](https://img.shields.io/badge/HTML5-D8B4B0?style=for-the-badge&logo=html5&logoColor=392533)
-![CSS3](https://img.shields.io/badge/CSS3-D8B4B0?style=for-the-badge&logo=css&logoColor=392533)
-![React](https://img.shields.io/badge/React-D8B4B0?style=for-the-badge&logo=react&logoColor=392533)
-![FastAPI](https://img.shields.io/badge/FastAPI-D8B4B0?style=for-the-badge&logo=fastapi&logoColor=392533)
+![HTML5](https://img.shields.io/badge/HTML5-E6BDBC?style=for-the-badge&logo=html5&logoColor=392533)
+![CSS3](https://img.shields.io/badge/CSS3-E6BDBC?style=for-the-badge&logo=css&logoColor=392533)
+![React](https://img.shields.io/badge/React-E6BDBC?style=for-the-badge&logo=react&logoColor=392533)
+![FastAPI](https://img.shields.io/badge/FastAPI-E6BDBC?style=for-the-badge&logo=fastapi&logoColor=392533)
 
 ### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-D8B4B0?style=for-the-badge&logo=postgresql&logoColor=392533)
-![MySQL](https://img.shields.io/badge/MySQL-D8B4B0?style=for-the-badge&logo=mysql&logoColor=392533)
-![SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-D8B4B0?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-E6BDBC?style=for-the-badge&logo=postgresql&logoColor=392533)
+![MySQL](https://img.shields.io/badge/MySQL-E6BDBC?style=for-the-badge&logo=mysql&logoColor=392533)
+![SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-E6BDBC?style=for-the-badge)
 
 ### Deployment
-![Vercel](https://img.shields.io/badge/Vercel-D8B4B0?style=for-the-badge&logo=vercel&logoColor=392533)
+![Vercel](https://img.shields.io/badge/Vercel-E6BDBC?style=for-the-badge&logo=vercel&logoColor=392533)
 
 ### Design & Creative Tools
-![Figma](https://img.shields.io/badge/Figma-D8B4B0?style=for-the-badge&logo=figma&logoColor=392533)
-![Canva](https://img.shields.io/badge/Canva-D8B4B0?style=for-the-badge&logo=canva&logoColor=392533)
-![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-D8B4B0?style=for-the-badge)
-![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-D8B4B0?style=for-the-badge)
-![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-D8B4B0?style=for-the-badge)
+![Figma](https://img.shields.io/badge/Figma-E6BDBC?style=for-the-badge&logo=figma&logoColor=392533)
+![Canva](https://img.shields.io/badge/Canva-E6BDBC?style=for-the-badge&logo=canva&logoColor=392533)
+![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-E6BDBC?style=for-the-badge)
+![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-E6BDBC?style=for-the-badge)
+![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-E6BDBC?style=for-the-badge)
 
 ## ♡ GitHub Stats
 
