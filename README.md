@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&pause=1000&color=D8B4B0&center=true&vCenter=true&width=500&lines=Romanticizing+my+life+as+a+developer+౨ৎ" alt="Romanticizing my life as a developer" />
+  <img src="./tagline.svg" alt="Romanticizing my life as a developer ౨ৎ"/>
 </p>
 
 ## ♡ About Me
