@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Yasha 🎀</h1>
 
 $$
-\color{#E6BDBC}{\textsf{Computer Science Student · Web Development · UI/UX Design}}
+\large\color{#E6BDBC}{\textbf{Computer Science Student · Web Development · UI/UX Design}}
 $$
 
 ## ♡ About Me
