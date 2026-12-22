@@ -30,9 +30,6 @@ $$
 ![MySQL](https://img.shields.io/badge/MySQL-E6BDBC?style=for-the-badge&logo=mysql&logoColor=392533)
 ![SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-E6BDBC?style=for-the-badge)
 
-### Deployment
-![Vercel](https://img.shields.io/badge/Vercel-E6BDBC?style=for-the-badge&logo=vercel&logoColor=392533)
-
 ### Design & Creative Tools
 ![Figma](https://img.shields.io/badge/Figma-E6BDBC?style=for-the-badge&logo=figma&logoColor=392533)
 ![Canva](https://img.shields.io/badge/Canva-E6BDBC?style=for-the-badge&logo=canva&logoColor=392533)
