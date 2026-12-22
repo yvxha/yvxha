@@ -4,10 +4,6 @@
   Computer Science Student · Web Development · UI/UX Design
 </p>
 
-<p align="center">
-  <img src="./tagline.svg" alt="Romanticizing my life as a developer ౨ৎ"/>
-</p>
-
 ## ♡ About Me
 
 <p> ✧ I love coding and making things both pretty and functional </p>
