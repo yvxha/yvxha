@@ -40,14 +40,13 @@ $$
 ## ♡ GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yvxha&show_icons=true&theme=rose&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=yvxha&show_icons=true&theme=rose&hide_border=true" width="495" alt="GitHub Stats" />
 </p>
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=yvxha&theme=rose&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=yvxha&theme=rose&hide_border=true" width="495" alt="GitHub Streak" />
 </p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yvxha&theme=rose&hide_border=true&layout=compact" alt="Most Used Languages" />
-</p>
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=yvxha&color=d98ca8&style=flat" alt="Profile Views" />
 </p>
